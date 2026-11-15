@@ -96,6 +96,9 @@ Available for freelance projects and technical collaborations.
   </tr>
 </table>
 
+> [!NOTE]
+> This is only part of what I do. Some of my projects are private, and others live on my self-hosted Git server, so they don't show up here.
+
 ## Tech stack
 
 <table>
