@@ -161,6 +161,8 @@ Open to freelance opportunities, consulting, and custom technical builds:
 - Native Linux desktop applications & CLI tools
 - Modern full-stack web applications & REST APIs (Next.js, NestJS, FastAPI)
 
+**Every freelance project starts with a meeting.** Get in touch to schedule one before any work begins.
+
 <br/>
 
 <div align="center">
