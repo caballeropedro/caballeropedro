@@ -9,16 +9,6 @@
 
 I study Data Science at [Universidad Simón Bolívar](https://www.unisimon.edu.co/) and run [AnthonWood](https://www.anthonwood.com).
 
-## Selected projects
-
-<img src="./assets/type.svg" width="20" height="20" align="absmiddle" alt=""> &nbsp; [**font-tastic**](https://github.com/caballeropedro/font-tastic) &nbsp; Try fonts in your running app and export the settings.
-
-<img src="./assets/box.svg" width="20" height="20" align="absmiddle" alt=""> &nbsp; [**just-released**](https://github.com/caballeropedro/just-released) &nbsp; Update tools from GitHub Releases on GNOME.
-
-<img src="./assets/mic.svg" width="20" height="20" align="absmiddle" alt=""> &nbsp; [**dji-mic**](https://github.com/caballeropedro/dji-mic) &nbsp; Control a DJI Mic Mini and monitor audio levels on Linux.
-
-<img src="./assets/plane.svg" width="20" height="20" align="absmiddle" alt=""> &nbsp; [**Google Ads bot**](https://github.com/caballeropedro/google-ads-telegram-bot) &nbsp; Track ad spend and get alerts on Telegram.
-
 ## Get in touch
 
-For freelance projects, email [me@anthonwood.com](mailto:me@anthonwood.com) to set up a call.
+For freelance work, email [me@anthonwood.com](mailto:me@anthonwood.com) to set up a call.
