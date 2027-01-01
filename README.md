@@ -7,7 +7,9 @@
   </a>
 </p>
 
-I study Data Science at [Universidad Simón Bolívar](https://www.unisimon.edu.co/) and run [AnthonWood](https://www.anthonwood.com).
+I’m currently focused on [**AnthonWood**](https://www.anthonwood.com), the company I founded. We build custom software for businesses, automate routine tasks like confirming orders, and bring sales and marketing data together.
+
+I also study Data Science at [Universidad Simón Bolívar](https://www.unisimon.edu.co/).
 
 ## Get in touch
 
