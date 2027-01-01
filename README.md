@@ -1,28 +1,24 @@
-<a href="https://www.anthonwood.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-    <img src="./assets/banner-light.svg" width="100%" alt="Pedro Caballero · Anthonwood · Software developer in Colombia">
-  </picture>
-</a>
+<p>
+  <a href="https://www.anthonwood.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.webp">
+      <img src="./assets/banner-light.webp" width="100%" alt="Pedro Caballero · Software developer in Colombia">
+    </picture>
+  </a>
+</p>
 
-I’m Pedro Antonio Caballero Madera. I study Data Science at [Universidad Simón Bolívar](https://www.unisimon.edu.co/) in Colombia.
+I study Data Science at [Universidad Simón Bolívar](https://www.unisimon.edu.co/) and run [AnthonWood](https://www.anthonwood.com).
 
-I write Python tools for Linux. My favorite kind of project starts with a question like “Can I change the settings on this microphone from a terminal?”
+## Selected projects
 
-### Linux tools
+<img src="./assets/mic.svg" width="20" height="20" align="absmiddle" alt=""> &nbsp; [**dji-mic**](https://github.com/caballeropedro/dji-mic) &nbsp; Control a DJI Mic Mini and monitor audio levels on Linux.
 
-[**dji-mic**](https://github.com/caballeropedro/dji-mic) · Plug a DJI Mic Mini receiver into a USB port and run `dji-mic status`. You can check the audio levels live, switch between mono and stereo, and adjust noise cancellation from the terminal.
+<img src="./assets/box.svg" width="20" height="20" align="absmiddle" alt=""> &nbsp; [**just-released**](https://github.com/caballeropedro/just-released) &nbsp; Update tools from GitHub Releases on GNOME.
 
-[**just-released**](https://github.com/caballeropedro/just-released) · I built this GNOME app for tools that aren’t in your package manager. Pick a file from GitHub Releases once and the app remembers which one to grab next time and where to install it.
+<img src="./assets/chat.svg" width="20" height="20" align="absmiddle" alt=""> &nbsp; [**Which AI Am I?**](https://github.com/caballeropedro/which-AI-I-am) &nbsp; Test how system prompts change a model’s replies.
 
-### Experiments and automation
+<img src="./assets/plane.svg" width="20" height="20" align="absmiddle" alt=""> &nbsp; [**Google Ads bot**](https://github.com/caballeropedro/google-ads-telegram-bot) &nbsp; Track ad spend and get alerts on Telegram.
 
-[**Which AI Am I?**](https://github.com/caballeropedro/which-AI-I-am) explores how a model’s tone changes when you rewrite its system prompt. I run the same set of questions across prompts and compare the answers for traits like candor and empathy.
+## Get in touch
 
-[**Google Ads Telegram bot**](https://github.com/caballeropedro/google-ads-telegram-bot) lets you check ad spend without opening the Google Ads dashboard. It also sends a daily report and alerts you when spending crosses a limit you set.
-
----
-
-I’m available for freelance work on Linux tools, data pipelines and web apps. [Tell me what you’re working on](mailto:caballeromaderapedroantonio@gmail.com) and we’ll schedule a call before we start.
-
-[anthonwood.com](https://www.anthonwood.com) &nbsp; · &nbsp; *Love, Order, Progress*
+For freelance projects, email [me@anthonwood.com](mailto:me@anthonwood.com) to set up a call.
