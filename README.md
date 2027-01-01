@@ -15,8 +15,6 @@ I study Data Science at [Universidad Simón Bolívar](https://www.unisimon.edu.c
 
 <img src="./assets/box.svg" width="20" height="20" align="absmiddle" alt=""> &nbsp; [**just-released**](https://github.com/caballeropedro/just-released) &nbsp; Update tools from GitHub Releases on GNOME.
 
-<img src="./assets/chat.svg" width="20" height="20" align="absmiddle" alt=""> &nbsp; [**Which AI Am I?**](https://github.com/caballeropedro/which-AI-I-am) &nbsp; Test how system prompts change a model’s replies.
-
 <img src="./assets/plane.svg" width="20" height="20" align="absmiddle" alt=""> &nbsp; [**Google Ads bot**](https://github.com/caballeropedro/google-ads-telegram-bot) &nbsp; Track ad spend and get alerts on Telegram.
 
 ## Get in touch
